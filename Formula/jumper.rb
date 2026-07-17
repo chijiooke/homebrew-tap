@@ -5,9 +5,9 @@
 class Jumper < Formula
   desc "Terminal endless-runner: hop the fox over the cacti"
   homepage "https://github.com/chijiooke/jumper"
-  version "0.1.0"
+  version "0.1.1"
   url "https://github.com/chijiooke/jumper/releases/download/v#{version}/jumper-v#{version}-darwin-universal.tar.gz"
-  sha256 "683c69edb2520b6284b29bdaa6ed23faee24e5c4b8d5348c14ba75699d93ddc9"
+  sha256 "39bf39e96116f66aa44278c130571d63427237905ed8c44c0a98676136b7c537"
   license "MIT"
 
   def install
